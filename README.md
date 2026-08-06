@@ -27,3 +27,4 @@ Developed an inventory analytics solution using SQL, Python and Power BI to supp
 * reorder_products.csv
 * top_products.csv
 * category_revenue.csv
+<img width="1316" height="757" alt="Screenshot 2026-06-07 115654" src="https://github.com/user-attachments/assets/842e6da3-f42b-4059-a24a-ca771c680d14" />
